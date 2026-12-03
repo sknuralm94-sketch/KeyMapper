@@ -3,7 +3,7 @@
 
 <p align="center">
   <img width="200" height="auto" src="https://github.com/sds100/KeyMapper/blob/master/app/src/main/ic_launcher-web.png">
-  <br/>
+  <br/
   
 </b>
 </p>
